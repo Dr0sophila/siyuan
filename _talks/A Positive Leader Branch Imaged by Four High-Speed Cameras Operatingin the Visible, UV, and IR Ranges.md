@@ -2,9 +2,9 @@
 title: "A Positive Leader Branch Imaged by Four High-Speed Cameras Operatingin the Visible, UV, and IR Ranges"
 collection: talks
 type: "Talk"
-permalink: /talks/2025-12-7
+permalink: /talks/2026-12-7
 venue: "2026 American Geophysical Union"
-date: 2025-12-7
+date: 2026-12-7
 location: "San Francisco, CA, USA"
 ---
 [More information here](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2090668)
